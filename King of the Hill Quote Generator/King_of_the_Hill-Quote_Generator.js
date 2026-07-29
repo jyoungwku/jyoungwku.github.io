@@ -1,6 +1,6 @@
 const randomNum = Math.floor(Math.random() * 3);
 
-console.log(randomNum);
+//console.log(randomNum);
 
 const kingOfTheHillObject = {
     name: ['Hank', 'Dale', 'Bobby', 'Peggy', 'Boomhauer'],
@@ -30,7 +30,34 @@ const kingOfTheHillObject = {
             "Dang ol' love, man.",
             "I tell you what man, that Y2K man. That old mainframe gonna come crashin' down on that old grid, man."
         ]
-    }
+    },
+   episode: {
+        hankEpisodes: [
+            "Season 9, Episode 11",
+            "Season 1, Episode 1",
+            "Season 1, Episode 3"
+        ],
+        daleEpisodes: [
+            "Season 6, Episode 2",
+            "Season 3, Episode 20",
+            "Season 3, Episode 9"
+        ],
+        bobbyEpisodes: [
+            "Season 6, Episode 1",
+            "Season 4, Episode 6",
+            "Season 1, Episode 6"
+        ],
+        peggyEpisodes: [
+            "Season 8, Episode 22",
+            "Season 6, Episode 19",
+            "Season 6, Episode 1"
+        ],
+        boomhauerEpisodes: [
+            "Season 3, Episode 1",
+            "Season 6, Episode 20",
+            "Season 4, Episode 10"
+        ]
+   }
 }
 
-console.log(kingOfTheHillObject.quote.dale[1]);
+console.log(kingOfTheHillObject.quote.boomhauer[1]);
