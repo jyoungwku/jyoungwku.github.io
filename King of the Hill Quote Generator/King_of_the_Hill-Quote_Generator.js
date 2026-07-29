@@ -1,11 +1,13 @@
+//Created random number generating variables for use in selecting character and quote
 const randomName = Math.floor(Math.random() * 5);
 const randomQuote = Math.floor(Math.random() * 3);
 const episodeSelector = randomQuote;
 
-//console.log(randomNum);
-
+//Created object to house all data and computations for quote generator
 const kingOfTheHillObject = {
+    //Created key-value pair with array storing character names
     name: ['Hank', 'Dale', 'Bobby', 'Peggy', 'Boomhauer'],
+    //Created key-value pair of an object with nested arrays storing quotes for each character
     quote: {
         Hank: [
             "Why would anyone do drugs when they could just mow a lawn?",
@@ -33,7 +35,8 @@ const kingOfTheHillObject = {
             "I tell you what man, that Y2K man. That old mainframe gonna come crashin' down on that old grid, man."
         ]
     },
-   episode: {
+    //Created key-value pair of an object with nested arrays storing the season and episode for each quote
+    episode: {
         hankEpisodes: [
             "Season 9, Episode 11",
             "Season 1, Episode 1",
@@ -60,31 +63,34 @@ const kingOfTheHillObject = {
             "Season 4, Episode 10"
         ]
    },
-   generateQuote () {
-    console.log('');
-    console.log("King of the Hill Quote Generator");
-    console.log("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
-    console.log('');
+    //Created method to generate quote   
+    generateQuote () {
+        console.log('');
+        console.log("King of the Hill Quote Generator");
+        console.log("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
+        console.log('');
 
-    let selectChar = this.name[randomName];
-    let selectQuote = this.quote[selectChar];
-    let selectEpisode = '';
+        //Created variables to store the randomly selected character, quote, and episode
+        let selectChar = this.name[randomName];
+        let selectQuote = this.quote[selectChar];
+        let selectEpisode = '';
 
-    if (selectChar === 'Hank') {
-        selectEpisode = this.episode.hankEpisodes[episodeSelector];
-    } else if (selectChar === 'Dale') {
-        selectEpisode = this.episode.daleEpisodes[episodeSelector];
-    } else if (selectChar === 'Bobby') {
-        selectEpisode = this.episode.bobbyEpisodes[episodeSelector];
-    } else if (selectChar === 'Peggy') {
-        selectEpisode = this.episode.peggyEpisodes[episodeSelector];
-    } else if (selectChar === 'Boomhauer') {
-        selectEpisode = this.episode.boomhauerEpisodes[episodeSelector];
-    }
+        //Created if/else statement to select correct season/episode that corresponds with quote
+        if (selectChar === 'Hank') {
+            selectEpisode = this.episode.hankEpisodes[episodeSelector];
+        } else if (selectChar === 'Dale') {
+            selectEpisode = this.episode.daleEpisodes[episodeSelector];
+        } else if (selectChar === 'Bobby') {
+            selectEpisode = this.episode.bobbyEpisodes[episodeSelector];
+        } else if (selectChar === 'Peggy') {
+            selectEpisode = this.episode.peggyEpisodes[episodeSelector];
+        } else if (selectChar === 'Boomhauer') {
+            selectEpisode = this.episode.boomhauerEpisodes[episodeSelector];
+        }
 
 
-    console.log(`${selectChar} said "${selectQuote[randomQuote]}" during ${selectEpisode}.`)
-    console.log();
+        console.log(`${selectChar} said "${selectQuote[randomQuote]}" during ${selectEpisode}.`)
+        console.log();
    }
 
 }
