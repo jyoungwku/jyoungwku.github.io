@@ -1,5 +1,6 @@
 const randomName = Math.floor(Math.random() * 5);
 const randomQuote = Math.floor(Math.random() * 3);
+const episodeSelector = randomQuote;
 
 //console.log(randomNum);
 
@@ -59,11 +60,33 @@ const kingOfTheHillObject = {
             "Season 4, Episode 10"
         ]
    },
-   selectQuote () {
-    console.log(kingOfTheHillObject.name[randomName]);
-    console.log(kingOfTheHillObject.quote.Hank[randomQuote]);
+   generateQuote () {
+    console.log('');
+    console.log("King of the Hill Quote Generator");
+    console.log("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
+    console.log('');
+
+    let selectChar = this.name[randomName];
+    let selectQuote = this.quote[selectChar];
+    let selectEpisode = '';
+
+    if (selectChar === 'Hank') {
+        selectEpisode = this.episode.hankEpisodes[episodeSelector];
+    } else if (selectChar === 'Dale') {
+        selectEpisode = this.episode.daleEpisodes[episodeSelector];
+    } else if (selectChar === 'Bobby') {
+        selectEpisode = this.episode.bobbyEpisodes[episodeSelector];
+    } else if (selectChar === 'Peggy') {
+        selectEpisode = this.episode.peggyEpisodes[episodeSelector];
+    } else if (selectChar === 'Boomhauer') {
+        selectEpisode = this.episode.boomhauerEpisodes[episodeSelector];
+    }
+
+
+    console.log(`${selectChar} said "${selectQuote[randomQuote]}" during ${selectEpisode}.`)
+    console.log();
    }
 
 }
 
-kingOfTheHillObject.selectQuote();
+kingOfTheHillObject.generateQuote();
