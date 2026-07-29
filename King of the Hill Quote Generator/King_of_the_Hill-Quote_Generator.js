@@ -1,31 +1,32 @@
-const randomNum = Math.floor(Math.random() * 3);
+const randomName = Math.floor(Math.random() * 5);
+const randomQuote = Math.floor(Math.random() * 3);
 
 //console.log(randomNum);
 
 const kingOfTheHillObject = {
     name: ['Hank', 'Dale', 'Bobby', 'Peggy', 'Boomhauer'],
     quote: {
-        hank: [
+        Hank: [
             "Why would anyone do drugs when they could just mow a lawn?",
             "That boy ain't right.",
             "I sell propane and propane accessories."
         ],
-        dale: [
+        Dale: [
             "Pocket Sand!",
             `If you're gonna shoot me I want Bobby Hill to take the shot, cause he'll put me down clean.`,
             "I'm skeptical that you could, yet intrigued that you may."
         ],
-        bobby: [
+        Bobby: [
             "That's my purse! I don't know you!",
             "Well I need a window seat, because this flower is wiltin' ",
-            "I'm a little worried about being a slut"
+            "I'm a little worried about being a slut."
         ],
-        peggy: [
+        Peggy: [
             "The proof is in the pudding, and I am that pudding.",
             "You get Nancy and I get Dale? Who's the clear winner there, huh? Dale!",
             "That's right Bobby. I think you will find that I have no testicles. Where's your secret weapon now, huh?"
         ],
-        boomhauer: [
+        Boomhauer: [
             "Tell y'what man, you talk'n bout ol' meanin' ah life, man, go read tha' ol hitchiker's guide, man, y'know talkin' bout ol, 42, man.",
             "Dang ol' love, man.",
             "I tell you what man, that Y2K man. That old mainframe gonna come crashin' down on that old grid, man."
@@ -57,7 +58,12 @@ const kingOfTheHillObject = {
             "Season 6, Episode 20",
             "Season 4, Episode 10"
         ]
+   },
+   selectQuote () {
+    console.log(kingOfTheHillObject.name[randomName]);
+    console.log(kingOfTheHillObject.quote.Hank[randomQuote]);
    }
+
 }
 
-console.log(kingOfTheHillObject.quote.boomhauer[1]);
+kingOfTheHillObject.selectQuote();
