@@ -1,5 +1,31 @@
 h1 {
   font-size: 100px;
-  color: khaki;
+  color: rgb(48, 138, 221);
   font-weight: bold;
+  box-sizing: border-box;
+  padding: 40px;
+  margin: 0;
+  text-align: center;
+  background-color: rgba(173, 216, 230, 0.89);
+}
+
+h1:hover {
+  color: rgba(173, 216, 230, 0.89);
+  background-color: rgb(48, 138, 221);
+}
+
+ul {
+  text-align: center;
+}
+
+li {
+  font-size: 16px;
+  font-weight: 300;
+  text-transform: uppercase;
+  display: inline-block;
+  color: rgb(48, 138, 221);
+}
+
+li:hover {
+  color:darkmagenta;
 }
